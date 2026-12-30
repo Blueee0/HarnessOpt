@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "demo": {
+      "command": "node",
+      "args": ["mcp/demo-server.ts"],
+      "timeoutMs": 3000
+    }
+  }
+}

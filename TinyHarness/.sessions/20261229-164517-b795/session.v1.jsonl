@@ -1,0 +1,14 @@
+{"type":"turn_started","ts":"2026-12-29T08:45:35.616Z"}
+{"type":"user_message","content":"我叫小明","ts":"2026-12-29T08:45:35.617Z"}
+{"type":"assistant_message","content":"你好，小明！很高兴认识你。有什么我可以帮你的吗？","reasoning":"The user just said \"我叫小明\" (My name is Xiaoming). This is a simple greeting/introduction. No tools needed. I should respond warmly.","toolCalls":[],"ts":"2026-12-29T08:45:37.536Z"}
+{"type":"turn_started","ts":"2026-12-29T08:45:42.021Z"}
+{"type":"user_message","content":"我叫什么名字","ts":"2026-12-29T08:45:42.022Z"}
+{"type":"assistant_message","content":"你叫小明呀！😊\n\n有什么我能帮你的吗？","toolCalls":[],"ts":"2026-12-29T08:45:43.765Z"}
+{"type":"turn_started","ts":"2026-12-29T08:45:55.056Z"}
+{"type":"user_message","content":"现在几点了？","ts":"2026-12-29T08:45:55.057Z"}
+{"type":"assistant_message","content":"","reasoning":"The user asks what time it is. I should call the get_current_time tool.","toolCalls":[{"id":"call_00_t2k3u9jqhtp9fcexbi6yqqq3","type":"function","function":{"name":"get_current_time","arguments":"{}"}}],"ts":"2026-12-29T08:45:56.828Z"}
+{"type":"tool_result","toolCallId":"call_00_t2k3u9jqhtp9fcexbi6yqqq3","name":"get_current_time","output":"2026-12-29T16:45:56+08:00","ts":"2026-12-29T08:45:56.829Z"}
+{"type":"assistant_message","content":"现在是 **2026年12月29日 16:45（下午4点45分）**，小明。😊\n\n还有其他需要帮忙的吗？","toolCalls":[],"ts":"2026-12-29T08:45:58.656Z"}
+{"type":"turn_started","ts":"2026-12-29T08:52:36.690Z"}
+{"type":"user_message","content":"我叫什么名字？","ts":"2026-12-29T08:52:36.693Z"}
+{"type":"turn_cancelled","ts":"2026-12-29T08:52:56.214Z"}
